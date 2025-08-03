@@ -1,0 +1,484 @@
+.tword_body {
+	display: flex;
+	flex-direction: column;
+	height: 580px;
+	width: 800px;
+	margin: 0;
+	background-color: #121212;
+	font-family: "NeueHaasUnica-Regular";
+	/* outline: solid 1px white; */
+}
+
+.tword_under_body {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+	width: 100%;
+	/* outline: solid 1px red; */
+}
+
+.tword_Box {
+	display: flex;
+	height: 25%;
+	width: 100%;
+	/* outline: solid 1px red; */
+}
+
+.tword_Box_main {
+	height: 50%;
+}
+
+.tword_groupBox {
+	display: flex;
+	margin: 10px;
+	width: 100%;
+	/* outline: solid 1px orange; */
+}
+
+.tword_groupBox_first {
+	display: flex;
+	width: 40%;
+	height: 100%;
+	/* outline: solid 1px blue; */
+}
+
+.tword_groupBox_main {
+	display: flex;
+	width: 100%;
+	margin: 10px;
+	/* outline: solid 1px orange; */
+}
+
+.tword_groupBox_second {
+	width: 60%;
+	display: flex;
+	flex-direction: column;
+	/* outline: solid 1px purple; */
+}
+
+.tword_groupBox_hor {
+	display: flex;
+	flex-direction: row;
+	height: 100%;
+	width: 100%;
+}
+
+.tword_groupBox_upper {
+	margin: 10px;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.tword_groupBox_under {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	/* height: 68%; */
+	height: 62%;
+	/* outline: solid 1px blue; */
+}
+
+.tword_groupBox_under_flat {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	/* outline: solid 1px green; */
+}
+
+.tword_groupBox_under_input {
+	width: 100%;
+	height: 16%;
+	display: flex;
+}
+
+.tword_groupBox_under_input_self {
+	width: 100%;
+	background-color: #191919;
+	border: 0;
+	caret-color: white;
+	color: white;
+	font-size: 11px;
+	padding: 0 6px;
+	border-radius: 8px;
+}
+
+.tword_groupBox_under_input_self:focus {
+	outline: none;
+}
+
+.tword_groupBox_under_arrows {
+	width: 100%;
+	height: 16%;
+	display: flex;
+}
+
+.tword_textArea {
+	outline: 0;
+	padding: 0 4px 0 4px;
+	width: 100%;
+	font-family: "NeueHaasUnica-Regular";
+	font-size: 12px;
+	color: white;
+	background-color: #191919;
+	border: 0;
+	border-radius: 0 8px 8px 0;
+	resize: none;
+}
+
+/* #tword_textArea_0 {
+	width: 100%;
+} */
+
+.tword_buttons_container {
+	width: 34px;
+	display: flex;
+	flex-direction: column;
+}
+
+.tword_button {
+	width: 34px;
+	background-color: #191919;
+	display: flex;
+	flex-direction: column;
+	color: white;
+	cursor: pointer;
+	border-width: 0 1px 0 0;
+	border-color: rgba(149, 155, 164, 0.48);
+	border-radius: 8px 0 0 8px;
+	align-items: center;
+	user-select: none;
+}
+
+#tword_button_copy_0,
+#tword_button_close_0 {
+	width: 100%;
+	height: 50%;
+}
+
+#tword_button_copy_0 {
+	border-bottom-left-radius: 0;
+	border-width: 0 1px 1px 0;
+}
+
+#tword_button_close_0 {
+	border-top-left-radius: 0;
+	border-width: 1px 1px 0 0;
+}
+
+.tword_button_under {
+	width: 100%;
+	border-width: 0;
+	border-radius: 8px;
+	font-size: 11px;
+	/* justify-content: center; */
+	align-items: start;
+	padding-top: 4px;
+	padding-left: 5px;
+}
+
+.tword_button_under_back {
+	border-radius: 8px 0 0 8px;
+	border-width: 0 1px 0 0;
+	opacity: 0;
+	cursor: default;
+}
+
+.tword_button_under_forward {
+	border-radius: 0 8px 8px 0;
+	border-width: 0 0 0 1px;
+}
+
+.tword_button_under_1 {
+	opacity: 0;
+	cursor: default;
+	margin: 2px 2px 0 0;
+}
+.tword_button_under_2 {
+	margin: 2px 2px 0 2px;
+}
+.tword_button_under_3 {
+	margin: 2px 0 0 2px;
+}
+.tword_button_under_4 {
+	margin: 2px 2px 2px 0;
+}
+.tword_button_under_5 {
+	margin: 2px 2px 2px 2px;
+}
+.tword_button_under_6 {
+	margin: 2px 0 2px 2px;
+}
+.tword_button_under_7 {
+	margin: 0 2px 2px 0;
+}
+.tword_button_under_8 {
+	margin: 0 2px 2px 2px;
+}
+.tword_button_under_9 {
+	margin: 0 0 2px 2px;
+}
+
+.tword_button_under_arrows {
+	width: 100%;
+}
+
+.tword_button:hover {
+	background-color: #232325;
+}
+
+.tword_button:active {
+	background-color: #2c2c2e;
+	border-color: transparent;
+}
+
+.tword_icon {
+	width: 20px;
+	height: 20px;
+	margin-top: 6px;
+	fill: white;
+	filter: invert(1);
+	pointer-events: none;
+}
+
+.tword_icon_under_arrows {
+	height: 12px;
+	margin: auto 0;
+}
+
+.tword_halloween_invert {
+	filter: invert(1);
+}
+
+.tword_halloween_main {
+	top: 233px;
+	left: 263px;
+	width: 50px;
+	filter: invert(1);
+}
+
+.tword_halloween_spider-fall {
+	top: 424px;
+	left: 652px;
+	width: 30px;
+}
+
+.tword_halloween_blood {
+	top: 502px;
+	left: 688px;
+	width: 30px;
+}
+
+.tword_halloween_witch-hat {
+	top: 422px;
+	left: 450px;
+	width: 30px;
+	transform: rotate(23deg);
+}
+
+.tword_halloween_pumpkin {
+	top: 420px;
+	left: 680px;
+	width: 30px;
+}
+
+.tword_halloween_bat {
+	top: 85px;
+	left: 470px;
+	width: 30px;
+}
+
+.tword_halloween_tombstone {
+	top: 425px;
+	left: 530px;
+	width: 20px;
+}
+
+.tword_halloween_black-evil-cat {
+	top: 280px;
+	left: 700px;
+	width: 20px;
+}
+
+.tword_halloween_bats {
+	top: 275px;
+	left: 470px;
+	width: 30px;
+}
+
+.tword_halloween_zombie {
+	top: 415px;
+	left: 180px;
+	width: 30px;
+}
+
+.tword_halloween_spider-web-circle {
+	top: 130px;
+	left: 625px;
+	width: 30px;
+	transform: rotate(23deg);
+}
+
+.tword_halloween_colored-castle {
+	top: 520px;
+	left: 730px;
+	width: 50px;
+}
+@font-face {
+	font-family: "NeueHaasUnica-Regular";
+	src: url("./assets/font/NeueHaasUnica-Regular.ttf") format("truetype");
+}
+/* =================================================== */
+
+.tword_textArea::-webkit-scrollbar {
+	width: 6px;
+}
+
+.tword_textArea::-webkit-scrollbar-track {
+	opacity: 0.2;
+}
+
+.tword_textArea::-webkit-scrollbar-track:hover {
+	opacity: 0.2;
+}
+
+.tword_textArea::-webkit-scrollbar-thumb {
+	background-color: rgb(255, 255, 255, 0.2);
+	border-radius: 100px;
+	border: 4px;
+}
+
+.tword_textArea::-webkit-scrollbar-thumb:hover {
+	background-color: rgb(255, 255, 255, 0.24);
+}
+
+.tword_textArea::-webkit-scrollbar-thumb:active {
+	background-color: rgb(255, 255, 255, 0.48);
+}
+
+/* ================================================= */
+
+.tword_light_theme .tword_body {
+	background-color: #fff;
+}
+
+.tword_light_theme .tword_textArea {
+	background-color: #f6f7f9;
+	color: black;
+}
+
+.tword_light_theme .tword_button {
+	background-color: #f6f7f8;
+	border-color: hsla(215, 8%, 51%, 0.12);
+	color: black;
+}
+.tword_light_theme .tword_button:hover {
+	background-color: #eaecee;
+}
+.tword_light_theme .tword_button:active {
+	background-color: #dddfe0;
+	border-color: transparent;
+}
+
+.tword_light_theme .tword_icon {
+	filter: invert(0);
+}
+
+.tword_light_theme .tword_halloween_invert {
+	filter: invert(0);
+}
+
+.tword_light_theme .tword_textArea::-webkit-scrollbar-thumb {
+	background-color: rgb(0, 0, 0, 0.2);
+}
+
+.tword_light_theme .tword_textArea::-webkit-scrollbar-thumb:hover {
+	background-color: rgb(0, 0, 0, 0.24);
+}
+
+.tword_light_theme .tword_textArea::-webkit-scrollbar-thumb:active {
+	background-color: rgb(0, 0, 0, 0.48);
+}
+
+.tword_light_theme .tword_textArea:focus-within::selection {
+	background-color: #f9eeb6;
+	color: #000;
+}
+
+.tword_light_theme .tword_groupBox_under_input_self {
+	caret-color: black;
+	background-color: #f6f7f9;
+	color: black;
+}
+
+.tword_light_theme .tword_groupBox_under_input_self:focus-within::selection {
+	background-color: #f9eeb6;
+	color: #000;
+}
+/* ================================================= */
+
+.tword_textArea:focus-within::selection {
+	background-color: #5e531b;
+	color: #fff;
+}
+
+.tword_selection_aqua .tword_textArea:focus-within::selection {
+	background-color: #b1d7fe;
+	color: #000;
+}
+
+.tword_selection_mango .tword_textArea:focus-within::selection {
+	background-color: #ffff63;
+	color: #000;
+}
+
+.tword_groupBox_under_input_self:focus-within::selection {
+	background-color: #5e531b;
+}
+
+.tword_selection_aqua .tword_groupBox_under_input_self:focus-within::selection {
+	background-color: #b1d7fe;
+	color: #000;
+}
+
+.tword_selection_mango .tword_groupBox_under_input_self:focus-within::selection {
+	background-color: #ffff63;
+	color: #000;
+}
+
+/* =============================== */
+
+.tword_textArea_small .tword_textArea {
+	font-size: 10px;
+}
+
+.tword_textArea_large .tword_textArea {
+	font-size: 14px;
+}
+
+.tword_abs {
+	position: absolute;
+	margin: 10px 0 0 35px;
+	width: 100px;
+	height: 100px;
+	pointer-events: none;
+	/* display: none; */
+
+	/* 
+
+проименовать groupbox и встраивать в groupbox 
+согласно таблице имен
+через js без предварительного указания в css.
+
+
+либо указать в css, проименовать все кратинки
+и согласно таблице имен управлять их
+параметром display. 
+
+-с помощью глобальной переменной просто вставлять
+картинку в посчитанное абсолютное положение
+используя таблицу позиций
+
+*/
+}

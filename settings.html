@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<title>Settings</title>
+		<link rel="stylesheet" type="text/css" href="settings.css" />
+		<script src="settings.js"></script>
+	</head>
+	<body class="tword_settings_body">
+		<div class="tword_settings_main_div">
+			<div class="tword_settings_div">
+				<h4 class="tword_h4">Dark Theme</h4>
+				<label class="tword_switch">
+					<input type="checkbox" class="tword_toggle" id="tword_toggle_theme" checked />
+					<span class="tword_slider"> </span>
+					<img class="tword_slider_off" src="assets/svg/tuiIconToggleOffLarge.svg" />
+					<img class="tword_slider_on" src="assets/svg/tuiIconToggleOnLarge.svg" />
+				</label>
+
+				<h4 class="tword_h4">Font size</h4>
+				<select class="tword_font_size_selector">
+					<option class="tword_font_size_selector_option tword_font_size_selector_option_1" value="10">Small</option>
+					<option class="tword_font_size_selector_option tword_font_size_selector_option_2" value="12">Medium</option>
+					<option class="tword_font_size_selector_option tword_font_size_selector_option_3" value="14">Large</option>
+				</select>
+
+				<h4 class="tword_h4">Selection color</h4>
+				<div class="tword_selection_option">
+					<input type="radio" class="tword_color_selector" id="tword_color_option_1" name="selectionColor" value="1" />
+					<label class="tword_option_label" id="tword_option_label_1" for="tword_color_option_1">Sgoosh' onka</label>
+					<input type="radio" class="tword_color_selector" id="tword_color_option_2" name="selectionColor" value="2" />
+					<label class="tword_option_label" id="tword_option_label_2" for="tword_color_option_2">Aqua</label>
+					<input type="radio" class="tword_color_selector" id="tword_color_option_3" name="selectionColor" value="3" />
+					<label class="tword_option_label" id="tword_option_label_3" for="tword_color_option_3">Mango</label>
+				</div>
+
+				<h4 class="tword_h4">Copy with numpad keys</h4>
+				<label class="tword_switch">
+					<input type="checkbox" class="tword_toggle" id="tword_toggle_copykeys" checked />
+					<span class="tword_slider"> </span>
+					<img class="tword_slider_off" src="assets/svg/tuiIconToggleOffLarge.svg" />
+					<img class="tword_slider_on" src="assets/svg/tuiIconToggleOnLarge.svg" />
+				</label>
+
+				<h4 class="tword_h4">Other</h4>
+				<div class="tword_exim">
+					<button class="tword_exim_bt" id="tword_export">Export</button>
+					<button class="tword_exim_bt" id="tword_import">Import</button>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
